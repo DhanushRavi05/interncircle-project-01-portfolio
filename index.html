@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dhanush Ravi - Personal Portfolio</title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-color: #f8fafc;
+            --accent-color: #38bdf8;
+            --muted-color: #94a3b8;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+        header {
+            background-color: var(--card-bg);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 2rem;
+            border-bottom: 1px solid #334155;
+        }
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--accent-color);
+        }
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 1.5rem;
+        }
+        nav a {
+            color: var(--text-color);
+            text-decoration: none;
+            font-weight: 500;
+        }
+        nav a:hover {
+            color: var(--accent-color);
+        }
+        main {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 3rem;
+        }
+        #bio {
+            padding: 2rem 0;
+        }
+        #bio h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        #bio h1 span {
+            color: var(--accent-color);
+        }
+        #bio p {
+            font-size: 1.1rem;
+            color: var(--muted-color);
+        }
+        .section-title {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            color: var(--accent-color);
+        }
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+            gap: 1rem;
+        }
+        .skill-card {
+            background-color: var(--card-bg);
+            padding: 1rem;
+            border-radius: 8px;
+            text-align: center;
+            border: 1px solid #334155;
+        }
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+        .project-card {
+            background-color: var(--card-bg);
+            border-radius: 8px;
+            padding: 1.5rem;
+            border: 1px solid #334155;
+        }
+        .project-card h3 {
+            color: var(--accent-color);
+            margin-bottom: 0.5rem;
+        }
+        .social-links {
+            display: flex;
+            gap: 1rem;
+        }
+        .social-btn {
+            background-color: var(--card-bg);
+            color: var(--text-color);
+            padding: 0.5rem 1.25rem;
+            border-radius: 6px;
+            text-decoration: none;
+            border: 1px solid #334155;
+        }
+        footer {
+            text-align: center;
+            padding: 2rem;
+            border-top: 1px solid #334155;
+            color: var(--muted-color);
+        }
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">Dhanush Ravi</div>
+        <nav>
+            <ul>
+                <li><a href="#bio">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="bio">
+            <h1>Hi, I'm <span>Dhanush Ravi</span></h1>
+            <p>Welcome to my personal portfolio! I am a passionate web developer focused on creating responsive, clean, and interactive web applications using semantic HTML5, CSS Flexbox and Grid, and modern web standards.</p>
+        </section>
+        <section id="skills">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">HTML5</div>
+                <div class="skill-card">CSS Flexbox</div>
+                <div class="skill-card">CSS Grid</div>
+                <div class="skill-card">JavaScript</div>
+                <div class="skill-card">Responsive Web Design</div>
+                <div class="skill-card">Git & GitHub</div>
+            </div>
+        </section>
+        <section id="projects">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <h3>Personal Portfolio Landing Page</h3>
+                    <p>A responsive landing page showcasing bio, skills, projects, and social links built with semantic HTML5 and CSS Grid/Flexbox.</p>
+                </article>
+                <article class="project-card">
+                    <h3>Web Application Project</h3>
+                    <p>A web project demonstrating modern design patterns and mobile-responsive layout structure.</p>
+                </article>
+            </div>
+        </section>
+        <section id="contact">
+            <h2 class="section-title">Social Links</h2>
+            <div class="social-links">
+                <a href="https://github.com/DhanushRavi05" target="_blank" class="social-btn">GitHub</a>
+                <a href="https://linkedin.com" target="_blank" class="social-btn">LinkedIn</a>
+                <a href="mailto:dhanush@example.com" class="social-btn">Email</a>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Dhanush Ravi. All rights reserved.</p>
+    </footer>
+</body>
+</html>
